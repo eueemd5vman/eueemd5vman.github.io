@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九九重阳久久健康_重阳节登高敬老_久久健康养生指南</title>
+<meta name="description" content="九九重阳久久健康官网，专注重阳节登高、敬老、菊花酒与秋冬养生知识，提供久久健康行动计划、社区活动资讯与长者关怀服务。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#b5432a;
+  --primary-deep:#8c2f1c;
+  --primary-soft:#f4ddd4;
+  --gold:#c8952f;
+  --ink:#2b2a28;
+  --ink-soft:#5c5a55;
+  --line:#e6dfd6;
+  --bg:#fbf7f2;
+  --card:#ffffff;
+  --teal:#3f6f63;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(43,42,40,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:min(1140px,92%);margin:0 auto}
+h1,h2,h3{line-height:1.35;font-weight:800;letter-spacing:.5px}
+.section{padding:clamp(48px,6vw,88px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,44px)}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--primary);
+  background:var(--primary-soft);padding:4px 12px;border-radius:999px;font-weight:700;margin-bottom:12px;
+}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--ink)}
+.section-head p{margin-top:12px;color:var(--ink-soft)}
+
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,247,242,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:clamp(1.05rem,2vw,1.3rem);color:var(--primary-deep);letter-spacing:1px}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--primary),var(--gold));
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;box-shadow:var(--shadow);
+}
+nav.main-nav ul{display:flex;list-style:none;gap:clamp(12px,2vw,28px);align-items:center}
+nav.main-nav a{color:var(--ink-soft);font-weight:600;font-size:.95rem;padding:6px 2px;border-bottom:2px solid transparent;transition:.25s}
+nav.main-nav a:hover,nav.main-nav a:focus,nav.main-nav a.active{color:var(--primary);border-bottom-color:var(--primary);text-decoration:none}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:11px 22px;border-radius:999px;border:1px solid transparent;cursor:pointer;
+  font-size:.95rem;font-weight:700;font-family:inherit;transition:.25s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(181,67,42,.28)}
+.btn-primary:hover{background:var(--primary-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:var(--primary-deep);border-color:var(--primary-soft)}
+.btn-ghost:hover{background:var(--primary-soft);text-decoration:none}
+.burger{
+  display:none;width:44px;height:42px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* 英雄区 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(72,26,14,.86),rgba(140,47,28,.72) 60%,rgba(63,111,99,.55)),
+    url("https://images.unsplash.com/photo-1509909756405-be0199881695?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(64px,9vw,120px) 0;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,60px);align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.2rem);letter-spacing:2px;text-shadow:0 4px 18px rgba(0,0,0,.25)}
+.hero h1 em{font-style:normal;color:#ffd894}
+.hero .lead{margin-top:18px;font-size:clamp(1rem,1.5vw,1.15rem);color:rgba(255,255,255,.92);max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-tags span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);padding:6px 14px;border-radius:999px;font-size:.85rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.hero-cta .btn-primary{background:#ffd894;color:#5b2314;box-shadow:0 10px 26px rgba(0,0,0,.22)}
+.hero-cta .btn-primary:hover{background:#ffe6b6}
+.hero-cta .btn-ghost{color:#fff;border-color:rgba(255,255,255,.5)}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(251,247,242,.96);color:var(--ink);border-radius:var(--radius);
+  padding:clamp(20px,3vw,30px);box-shadow:0 24px 50px rgba(0,0,0,.25);
+}
+.hero-card h3{font-size:1.1rem;color:var(--primary-deep);margin-bottom:14px}
+.hero-card ul{list-style:none;display:grid;gap:12px}
+.hero-card li{display:flex;gap:10px;font-size:.93rem;color:var(--ink-soft);align-items:flex-start}
+.hero-card li b{color:var(--primary);font-size:1rem;line-height:1.6}
+.hero-card .note{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:.85rem;color:var(--ink-soft)}
+
+/* 数据条 */
+.stats{border-bottom:1px solid var(--line);background:var(--card)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line)}
+.stat{background:var(--card);padding:clamp(20px,3vw,32px) 16px;text-align:center}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--primary);font-weight:900;letter-spacing:1px}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* 卡片通用 */
+.grid{display:grid;gap:clamp(18px,2.4vw,28px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(43,42,40,.04);
+  transition:transform .3s,box-shadow .3s,border-color .3s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--primary-soft)}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--primary-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card-body{padding:clamp(16px,2.2vw,24px);display:flex;flex-direction:column;flex:1}
+.card-body .tag{font-size:.75rem;color:var(--teal);font-weight:700;letter-spacing:1px;margin-bottom:8px}
+.card-body h3{font-size:1.12rem;margin-bottom:10px;color:var(--ink)}
+.card-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.82rem;color:var(--ink-soft)}
+.like-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:5px 12px;cursor:pointer;font-family:inherit;font-size:.82rem;color:var(--ink-soft);transition:.25s;display:inline-flex;gap:6px;align-items:center}
+.like-btn:hover{border-color:var(--primary);color:var(--primary)}
+.like-btn.liked{background:var(--primary);border-color:var(--primary);color:#fff}
+
+/* 行动方案 */
+.plan{background:linear-gradient(180deg,#fbf7f2,#f6ece3)}
+.plan-list{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.2vw,24px)}
+.plan-item{
+  background:var(--card);border-radius:var(--radius);padding:clamp(20px,2.6vw,30px);
+  border-top:4px solid var(--gold);box-shadow:0 4px 14px rgba(43,42,40,.05);transition:.3s;
+}
+.plan-item:nth-child(2){border-top-color:var(--primary)}
+.plan-item:nth-child(3){border-top-color:var(--teal)}
+.plan-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.plan-item .num{font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--gold);margin-bottom:8px}
+.plan-item h3{font-size:1.1rem;margin-bottom:10px}
+.plan-item p{font-size:.92rem;color:var(--ink-soft)}
+
+/* 活动筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.chip{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:8px 18px;cursor:pointer;
+  font-family:inherit;font-size:.88rem;color:var(--ink-soft);font-weight:600;transition:.25s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:8px;background:var(--card);
+  border:1px solid var(--line);border-radius:999px;padding:6px 8px 6px 16px;
+}
+.search-box input{border:none;outline:none;font-family:inherit;font-size:.9rem;background:transparent;color:var(--ink);width:clamp(120px,20vw,190px)}
+.search-box button{border:none;background:var(--primary);color:#fff;border-radius:999px;padding:7px 16px;cursor:pointer;font-family:inherit;font-size:.85rem;font-weight:700;transition:.25s}
+.search-box button:hover{background:var(--primary-deep)}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:40px 0;font-size:.95rem}
+.empty-tip.show{display:block}
+
+/* 故事区 */
+.story-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.story-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3}
+.story-media img{width:100%;height:100%;object-fit:cover}
+.story-text h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:16px}
+.story-text p{color:var(--ink-soft);margin-bottom:14px;font-size:.95rem}
+.story-text blockquote{
+  border-left:4px solid var(--gold);background:var(--primary-soft);padding:14px 18px;
+  border-radius:0 12px 12px 0;font-size:.95rem;color:var(--primary-deep);margin:18px 0;
+}
+
+/* 指标 */
+.metric-list{display:grid;gap:18px;margin-top:22px}
+.metric{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+.metric .row{display:flex;justify-content:space-between;font-size:.88rem;font-weight:700;margin-bottom:10px}
+.metric .row span:last-child{color:var(--primary)}
+.bar{height:10px;border-radius:999px;background:#efe6db;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--primary));width:0;transition:width 1.4s ease}
+
+/* FAQ */
+.faq{max-width:900px;margin:0 auto;display:grid;gap:14px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s}
+.faq-item:hover{border-color:var(--primary-soft)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q .ico{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:grid;place-items:center;font-size:1rem;transition:.3s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);background:var(--primary);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a p{padding:0 22px 20px}
+
+/* CTA 订阅 */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary-deep),var(--primary) 60%,var(--teal));color:#fff;
+  border-radius:var(--radius);padding:clamp(30px,5vw,56px);text-align:center;box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:12px}
+.cta-band p{color:rgba(255,255,255,.9);max-width:46em;margin:0 auto 26px;font-size:.95rem}
+.subscribe{display:flex;gap:10px;max-width:520px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.subscribe input{
+  flex:1;min-width:200px;border:none;border-radius:999px;padding:13px 22px;font-family:inherit;font-size:.92rem;outline:none;
+}
+.subscribe input:focus{box-shadow:0 0 0 3px rgba(255,216,148,.6)}
+.subscribe button{border:none;border-radius:999px;padding:13px 28px;font-family:inherit;font-weight:800;cursor:pointer;background:#ffd894;color:#5b2314;transition:.25s}
+.subscribe button:hover{background:#ffe6b6;transform:translateY(-2px)}
+.form-msg{margin-top:14px;font-size:.88rem;color:#ffe6b6;min-height:1.2em}
+
+/* 页脚 */
+footer.site-footer{background:#241f1c;color:#c9c1b7;padding:clamp(40px,6vw,68px) 0 28px;margin-top:clamp(48px,7vw,90px)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(24px,3vw,40px)}
+.footer-grid h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.footer-grid p,.footer-grid a{font-size:.88rem;color:#c9c1b7;line-height:2}
+.footer-grid ul{list-style:none}
+.footer-grid a:hover{color:#ffd894;text-decoration:none}
+.footer-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:900;font-size:1.1rem;margin-bottom:14px}
+.footer-logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(140deg,var(--primary),var(--gold));display:grid;place-items:center;color:#fff;font-size:.95rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:36px;padding-top:20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#9b9289}
+
+/* 浮动 */
+.float-tools{position:fixed;right:18px;bottom:22px;display:flex;flex-direction:column;gap:10px;z-index:70}
+.fbtn{
+  width:48px;height:48px;border-radius:14px;border:1px solid var(--line);background:var(--card);
+  color:var(--primary-deep);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  display:grid;place-items:center;transition:.25s;font-family:inherit;
+}
+.fbtn:hover{background:var(--primary);color:#fff;border-color:var(--primary);transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:#241f1c;color:#fff;padding:12px 24px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.35s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(36,31,28,.6);display:grid;place-items:center;padding:20px;
+  z-index:110;opacity:0;pointer-events:none;transition:.3s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:var(--card);border-radius:var(--radius);max-width:520px;width:100%;padding:clamp(24px,4vw,38px);
+  box-shadow:0 30px 70px rgba(0,0,0,.35);transform:translateY(16px);transition:.3s;max-height:86vh;overflow:auto;
+}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{font-size:1.2rem;color:var(--primary-deep);margin-bottom:12px}
+.modal-card p{font-size:.92rem;color:var(--ink-soft);margin-bottom:10px}
+.modal-card .close-row{text-align:right;margin-top:18px}
+
+/* 动画显现 */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:32px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .plan-list{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .story-wrap{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;align-items:stretch;gap:0;padding:8px 0}
+  nav.main-nav a{display:block;padding:13px 24px;border-bottom:none}
+  nav.main-nav a:hover{background:var(--primary-soft)}
+  .nav-actions .btn-ghost{display:none}
+  .burger{display:flex}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .grid-3,.grid-2,.plan-list{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .section{padding:44px 0}
+}
+@media (max-width:480px){
+  .hero-cta .btn{width:100%}
+  .stats-grid{grid-template-columns:1fr}
+  .float-tools{right:12px;bottom:14px}
+  .fbtn{width:44px;height:44px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="返回九九重阳久久健康首页">
+      <span class="mark" aria-hidden="true">九</span>
+      九九重阳久久健康
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">重阳之源</a></li>
+        <li><a href="#plan">久久健康计划</a></li>
+        <li><a href="#events">社区活动</a></li>
+        <li><a href="#story">长者故事</a></li>
+        <li><a href="#metrics">健康观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#subscribe">预约咨询</a>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>九九重阳，<em>久久健康</em>伴你登高望远</h1>
+        <p class="lead">重阳节又称登高节、敬老节。九九重阳久久健康以"登高、赏菊、敬老、养生"四条主线，把传统节俗翻译成可长期坚持的健康生活方式，让长辈与家人一同在秋日里收获稳稳的康健。</p>
+        <div class="hero-tags">
+          <span>登高养肺</span>
+          <span>重阳敬老</span>
+          <span>秋日养生</span>
+          <span>长者关怀</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#plan">查看久久健康计划</a>
+          <a class="btn btn-ghost" href="#events">近期社区活动</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="重阳健康要点速览">
+        <h3>重阳日健康要点速览</h3>
+        <ul>
+          <li><b>①</b><span>登高前先热身 10 分钟，坡度以缓为宜，随身带温水和常用药。</span></li>
+          <li><b>②</b><span>菊花茶偏凉，脾胃虚寒者宜搭配红枣或枸杞，少量多次饮用。</span></li>
+          <li><b>③</b><span>秋燥当令，室内湿度保持在 45%—60%，早晚注意颈背保暖。</span></li>
+          <li><b>④</b><span>陪伴是最好的敬老礼物，每周一次面对面长谈胜过任何补品。</span></li>
+        </ul>
+        <p class="note">以上内容整理自久久健康栏目日常科普，供节日出行参考。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats" aria-label="九九重阳久久健康服务数据">
+    <div class="container stats-grid">
+      <div class="stat"><strong>9.9</strong><span>九九健康日品牌符号</span></div>
+      <div class="stat"><strong>120+</strong><span>社区敬老活动场次</span></div>
+      <div class="stat"><strong>36</strong><span>条秋日养生指引</span></div>
+      <div class="stat"><strong>8年</strong><span>专注长者健康陪伴</span></div>
+    </div>
+  </div>
+
+  <!-- 重阳之源 -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">重阳之源</span>
+        <h2>从登高避寒到久久健康，理解九九重阳的三重含义</h2>
+        <p>农历九月初九，两九相重，故称重阳。古人登高祈安、佩插茱萸、饮菊花酒，今日我们把这些习俗重新理解为运动、饮食与陪伴，九九重阳久久健康由此而生。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=70" alt="秋日山脊上登高远眺的人群" loading="lazy"></div>
+          <div class="card-body">
+            <p class="tag">节俗 · 登高</p>
+            <h3>登高：秋日里最温和的有氧</h3>
+            <p>重阳登高并非竞技，缓坡慢行、走走停停，让心肺在舒适区间活动，才是久久健康倡导的方式。建议每次 40 分钟以内，途中小口补水，避免大汗后受风。</p>
+            <div class="card-foot">
+              <span>阅读约 3 分钟</span>
+              <button class="like-btn" data-like aria-label="为登高条目点赞">♡ <b>128</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=800&q=70" alt="秋日盛开的黄菊与绿色枝叶" loading="lazy"></div>
+          <div class="card-body">
+            <p class="tag">节俗 · 赏菊</p>
+            <h3>赏菊：把秋燥写成一杯温饮</h3>
+            <p>菊花入茶清润，但性偏凉。久久健康建议搭配枸杞、红枣调平寒性，下午三点前后饮用更贴合身体节律，睡前则少饮，以免夜起影响睡眠质量。</p>
+            <div class="card-foot">
+              <span>阅读约 3 分钟</span>
+              <button class="like-btn" data-like aria-label="为赏菊条目点赞">♡ <b>96</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516307365426-bea591f05011?auto=format&fit=crop&w=800&q=70" alt="家庭成员围坐交流的温暖场景" loading="lazy"></div>
+          <div class="card-body">
+            <p class="tag">节俗 · 敬老</p>
+            <h3>敬老：久久健康的情感底色</h3>
+            <p>重阳被定为老年节后，敬老成为节日核心。久久健康推动"一周一通话、一月一聚餐、一季一体检"的家庭约定，把仪式感沉淀为稳定的陪伴节奏。</p>
+            <div class="card-foot">
+              <span>阅读约 3 分钟</span>
+              <button class="like-btn" data-like aria-label="为敬老条目点赞">♡ <b>214</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 久久健康计划 -->
+  <section class="section plan" id="plan">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">久久健康计划</span>
+        <h2>九九重阳久久健康三步行动，让节日关怀落到日常</h2>
+        <p>我们把重阳节的一天拆成三段可执行的行动：晨间舒展、午后温养、夜间陪伴。简单、可复制，适合长辈与子女共同完成。</p>
+      </div>
+      <div class="plan-list">
+        <div class="plan-item reveal">
+          <p class="num">STEP 01 · 晨间</p>
+          <h3>舒展与登高，唤醒秋日身体</h3>
+          <p>起床后先做 10 分钟关节活动，再出门缓坡慢行。关注脚下的落叶与湿滑台阶，步幅放小，呼吸匀长。返家后温水擦身，及时更换汗湿衣物，避免秋凉侵体。</p>
+        </div>
+        <div class="plan-item reveal">
+          <p class="num">STEP 02 · 午后</p>
+          <h3>饮食温养，守住秋燥关口</h3>
+          <p>重阳糕可浅尝，注意控制糖分；梨、银耳、百合润燥，搭配适量优质蛋白。下午一杯温热的菊花枸杞饮，与家人分食一盘应季水果，是最松弛的养生时刻。</p>
+        </div>
+        <div class="plan-item reveal">
+          <p class="num">STEP 03 · 夜间</p>
+          <h3>陪伴长谈，安顿情绪与睡眠</h3>
+          <p>关掉电视，聊聊近况与旧事。久久健康建议提前半小时调暗灯光，泡脚水温控制在 40℃ 左右，睡前不饮浓茶。稳定的情绪与作息，是久久健康最朴素的底座。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区活动 -->
+  <section class="section" id="events">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">社区活动</span>
+        <h2>九九重阳久久健康社区行，正在发生的秋日约定</h2>
+        <p>以下活动可按类别筛选，也可用关键词搜索。点击分类标签查看对应活动，输入"登高""茶饮"等词会即时过滤列表。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="活动筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="登高">登高</button>
+        <button class="chip" data-cat="茶饮">茶饮</button>
+        <button class="chip" data-cat="陪伴">陪伴</button>
+        <button class="chip" data-cat="讲座">讲座</button>
+        <div class="search-box">
+          <input type="search" id="eventSearch" placeholder="搜索活动名称" aria-label="搜索社区活动">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="eventGrid">
+        <article class="card reveal" data-cat="登高" data-title="重阳缓坡登高日">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=800&q=70" alt="清晨山道上结伴缓坡登高的中老年人" loading="lazy"></div>
+          <div class="card-body">
+            <p class="tag">登高</p>
+            <h3>重阳缓坡登高日</h3>
+            <p>面向 55 岁以上居民的轻量徒步，全程约 3 公里缓坡，配备随队志愿者与急救包，途中设置两处补水点。</p>
+            <div class="card-foot"><span>九月初九 · 08:30</span><button class="like-btn" data-like aria-label="点赞重阳缓坡登高日">♡ <b>77</b></button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="茶饮" data-title="菊花茶饮搭配课">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=70" alt="桌面上摆放的菊花茶与茶具" loading="lazy"></div>
+          <div class="card-body">
+            <p class="tag">茶饮</p>
+            <h3>菊花茶饮搭配课</h3>
+            <p>讲解菊花、枸杞、红枣的搭配比例与冲泡水温，现场品鉴三款适口茶饮，并发放秋日饮茶小卡片。</p>
+            <div class="card-foot"><span>九月十二 · 14:00</span><button class="like-btn" data-like aria-label="点赞菊花茶饮搭配课">♡ <b>65</b></button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="陪伴" data-title="九九陪伴长谈会">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1476234251651-f353703a034d?auto=format&fit=crop&w=800&q=70" alt="两代人面对面坐下交谈的家庭场景" loading="lazy"></div>
+          <div class="card-body">
+            <p class="tag">陪伴</p>
+            <h3>九九陪伴长谈会</h3>
+            <p>子女与长辈共同参加的主题聚会，以"一张老照片、一件旧物"开场，让陪伴自然发生，拒绝尴尬式关怀。</p>
+            <div class="card-foot"><span>九月二十 · 15:00</span><button class="like-btn" data-like aria-label="点赞九九陪伴长谈会">♡ <b>102</b></button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="讲座" data-title="秋冬季慢病防护讲座">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" alt="社区健康讲座现场听众认真学习" loading="lazy"></div>
+          <div class="card-body">
+            <p class="tag">讲座</p>
+            <h3>秋冬季慢病防护讲座</h3>
+            <p>围绕气温骤降时的血压波动、关节养护与用药管理展开，用易懂案例讲解家庭自测与就医时机。</p>
+            <div class="card-foot"><span>九月廿五 · 09:30</span><button class="like-btn" data-like aria-label="点赞秋冬季慢病防护讲座">♡ <b>58</b></button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="登高" data-title="城市公园赏菊行走">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="秋日公园中盛开的菊花与散步小径" loading="lazy"></div>
+          <div class="card-body">
+            <p class="tag">登高</p>
+            <h3>城市公园赏菊行走</h3>
+            <p>适合行动不便长者的平路行走，边走边认识公园里的菊花品种，全程有座椅休憩，节奏舒缓。</p>
+            <div class="card-foot"><span>十月一日 · 10:00</span><button class="like-btn" data-like aria-label="点赞城市公园赏菊行走">♡ <b>44</b></button></div>
+          </div>
+        </article>
+        <article class="card reveal" data-cat="陪伴" data-title="九九健康家庭日">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?auto=format&fit=crop&w=800&q=70" alt="三代同堂家庭在户外合影的合影照" loading="lazy"></div>
+          <div class="card-body">
+            <p class="tag">陪伴</p>
+            <h3>九九健康家庭日</h3>
+            <p>以家庭为单位报名，设置轻量运动和秋日手作两个环节，把敬老从单向照顾变成全家共同的记忆。</p>
+            <div class="card-foot"><span>十月五日 · 全天</span><button class="like-btn" data-like aria-label="点赞九九健康家庭日">♡ <b>131</b></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">暂时没有匹配的活动，换个关键词试试，或查看"全部"活动。</p>
+    </div>
+  </section>
+
+  <!-- 长者故事 -->
+  <section class="section plan" id="story">
+    <div class="container story-wrap">
+      <div class="story-media reveal">
+        <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1000&q=70" alt="秋日林间小路上散步的长者背影" loading="lazy">
+      </div>
+      <div class="story-text reveal">
+        <span class="eyebrow">长者故事</span>
+        <h2>把九九重阳过成久久健康，一位七旬长者的秋日日常</h2>
+        <p>七十二岁的周阿姨住在老城区的单位楼下。三年前的一次体检后，她给自己定下"九九重阳久久健康"的小目标：每天走够五千步，每周给老友打两次电话，每月整理一次旧照片。</p>
+        <p>今年重阳，她第一次报名参加缓坡登高。"不求快，只求走到山顶还能笑着拍照。"她说，登高不是为了征服哪座山，而是提醒自己身体还听使唤，心里还有想看风景的念头。</p>
+        <blockquote>"九九重阳，图的是长长久久。健康不是补出来的，是每天多走一点点、多笑一点点攒出来的。"</blockquote>
+        <p>在她看来，久久健康还包括对家人的体谅——孩子们工作忙，不必节日当天非赶回来不可，一通电话、一段语音，同样能让重阳有温度。</p>
+        <p style="margin-top:18px">
+          <button class="btn btn-primary" id="storyMore" data-open="storyModal">阅读完整故事</button>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 健康观察 -->
+  <section class="section" id="metrics">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">健康观察</span>
+        <h2>九九重阳久久健康的秋日观察指标</h2>
+        <p>以下指标来自九九重阳久久健康栏目对社区参与家庭的日常记录汇总，用于提示生活方式的调整方向，不作为医疗诊断依据。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="reveal">
+          <article class="card">
+            <div class="thumb"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=70" alt="晨光中运动的老年人伸展身体" loading="lazy"></div>
+            <div class="card-body">
+              <p class="tag">观察 · 运动</p>
+              <h3>节日前后步数活跃度明显上升</h3>
+              <p>重阳前后一周，参与者的日均步数普遍高于日常水平，但活动后两天明显回落。久久健康建议把登高的节奏延续到平日，用分散的小段行走替代集中一次的运动。</p>
+            </div>
+          </article>
+        </div>
+        <div class="reveal">
+          <div class="metric-list">
+            <div class="metric">
+              <div class="row"><span>每日规律饮水</span><span>78%</span></div>
+              <div class="bar"><i data-w="78%"></i></div>
+            </div>
+            <div class="metric">
+              <div class="row"><span>每周三次以上散步</span><span>66%</span></div>
+              <div class="bar"><i data-w="66%"></i></div>
+            </div>
+            <div class="metric">
+              <div class="row"><span>每日与家人交流超过 10 分钟</span><span>54%</span></div>
+              <div class="bar"><i data-w="54%"></i></div>
+            </div>
+            <div class="metric">
+              <div class="row"><span>秋冬注意颈背保暖</span><span>81%</span></div>
+              <div class="bar"><i data-w="81%"></i></div>
+            </div>
+            <div class="metric">
+              <div class="row"><span>定期自测血压并记录</span><span>47%</span></div>
+              <div class="bar"><i data-w="47%"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section plan" id="faq">
+    <div class="container">
+      <div class="section-head reveal" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于九九重阳久久健康的常见问答</h2>
+        <p>点击问题展开答案，内容围绕重阳出行、饮食与陪伴展开。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">重阳登高，长辈需要做哪些准备？<span class="ico">+</span></button>
+          <div class="faq-a"><p>穿防滑软底鞋，随身带温水、常用药和一件薄外套；出发前做 10 分钟关节活动，路线选择缓坡与有座椅的路段。若近期有胸闷、头晕等不适，应暂停登高并咨询医生。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">菊花茶人人都能喝吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>菊花性偏凉，脾胃虚寒、易腹泻者不宜空腹或大量饮用。久久健康建议搭配枸杞、红枣调平寒性，每次少量、温热饮用，睡前避免饮用浓茶。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">重阳糕怎么吃更合适？<span class="ico">+</span></button>
+          <div class="faq-a"><p>重阳糕主料多为糯米与糖，口感黏糯、升糖较快。建议切小块浅尝，搭配清茶，糖尿病及消化功能较弱者应控制份量，或用蒸南瓜、烤红薯等应季食物替代部分甜点。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">不能回家陪长辈，怎样表达重阳心意？<span class="ico">+</span></button>
+          <div class="faq-a"><p>固定时间视频或电话，聊聊具体的小事；把体检预约、药品续方等琐事替长辈安排妥当；寄一份有实用性的礼物并附上手写卡片。久久健康认为，稳定而具体的关心比节日当天的仪式更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">参加社区活动需要提前报名吗？<span class="ico">+</span></button>
+          <div class="faq-a"><p>登高与讲座类活动因涉及保险与场地，需提前报名；茶饮课与公园行走可现场参与，建议提前十分钟到场。报名信息可在社区服务点咨询，名额有限，按先后顺序安排。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section class="section" id="subscribe">
+    <div class="container">
+      <div class="cta-band reveal">
+        <h2>把九九重阳久久健康，写进你的日历</h2>
+        <p>留下邮箱，每月收到一份秋日养生与社区活动简报，包含登高路线提醒、应季饮食建议与长者关怀小贴士。我们只发有用内容，随时可退订。</p>
+        <form class="subscribe" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="订阅邮箱">
+          <button type="submit">免费订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="mark" aria-hidden="true">九</span>九九重阳久久健康</div>
+        <p>九九重阳久久健康，围绕重阳节登高、赏菊、敬老与秋日养生，为社区家庭提供可长期坚持的健康生活方式内容与活动组织服务。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#about">重阳之源</a></li>
+          <li><a href="#plan">久久健康计划</a></li>
+          <li><a href="#events">社区活动</a></li>
+          <li><a href="#story">长者故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#plan">重阳登高注意</a></li>
+          <li><a href="#plan">菊花茶饮搭配</a></li>
+          <li><a href="#metrics">秋冬季保暖</a></li>
+          <li><a href="#faq">重阳糕怎么吃</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#subscribe">订阅健康简报</a></li>
+          <li><a href="#events">报名社区活动</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九九重阳久久健康 · 本站内容为健康生活方式科普，不替代专业医疗建议。</span>
+      <span>重阳敬老 · 久久为功</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button class="fbtn" id="copyBtn" title="复制本页链接" aria-label="复制本页链接">⧉</button>
+  <button class="fbtn" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="storyModal" role="dialog" aria-modal="true" aria-labelledby="storyModalTitle">
+  <div class="modal-card">
+    <h3 id="storyModalTitle">周阿姨的久久健康清单</h3>
+    <p>周阿姨把重阳过成了日常：每天清晨沿着河堤走三千步，遇到邻居就站着聊几句；午后泡一杯菊花枸杞饮，配两片苹果；晚饭后与女儿通十分钟电话。</p>
+    <p>她还有一张手写的"久久健康清单"：每年重阳做一次体检，每季度整理一次家中药品，每月替自己买一束花。她说，清单不长，但每一条都能做到。</p>
+    <p>今年登高那天，她在山顶给老友们发了同一张照片，配文是："九九重阳，久久健康，明年还来。"</p>
+    <div class="close-row"><button class="btn btn-primary" data-close="storyModal">关闭</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  if(burger && mainNav){
+    burger.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        if(window.innerWidth <= 768){
+          mainNav.classList.remove('open');
+          burger.classList.remove('open');
+          burger.setAttribute('aria-expanded','false');
+        }
+      });
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href');
+    return document.querySelector(id);
+  });
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === current);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var count = parseInt(num.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? count + 1 : Math.max(0, count - 1);
+      btn.setAttribute('aria-label', liked ? '取消点赞' : '点赞');
+      if(liked) toast('已点赞，感谢你的支持');
+    });
+  });
+
+  /* 活动筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#eventGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('eventSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeCat = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var kwOk = !keyword || title.indexOf(keyword) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(emptyTip) emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    keyword = (searchInput.value || '').trim();
+    applyFilter();
+    if(keyword){
+      var shown = cards.filter(function(c){ return c.style.display !== 'none'; }).length;
+      toast(shown > 0 ? '找到 ' + shown + ' 场相关活动' : '没有找到相关活动');
+    }
+  }
+  if(searchBtn) searchBtn.addEventListener('click', doSearch);
+  if(searchInput){
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+    });
+    searchInput.addEventListener('input', function(){
+      if(searchInput.value === ''){ keyword = ''; applyFilter(); }
+    });
+  }
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var answer = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        var a = it.querySelector('.faq-a');
+        if(a) a.style.maxHeight = null;
+        var q = it.querySelector('.faq-q');
+        if(q) q.setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.add('show'); document.body.style.overflow = 'hidden'; }
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    if(m){ m.classList.remove('show'); document.body.style.overflow = ''; }
+  }
+  document.querySelectorAll('[data-open]').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(b.getAttribute('data-open')); });
+  });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m){ closeModal(m.id); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(function(m){ closeModal(m.id); });
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ toast('链接已复制，可分享给家人'); }
+      function fail(){ toast('复制失败，请手动复制地址栏链接'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fail);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch(err){ fail(); }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(toTop) toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var formMsg = document.getElementById('formMsg');
+  if(subForm){
+    subForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = (subEmail.value || '').trim();
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      if(!ok){
+        formMsg.style.color = '#ffe6b6';
+        formMsg.textContent = '请填写有效的邮箱地址，例如 name@example.com';
+        subEmail.focus();
+        return;
+      }
+      formMsg.style.color = '#fff';
+      formMsg.textContent = '订阅成功，九九重阳久久健康的首份简报将发送至 ' + val;
+      subEmail.value = '';
+      toast('订阅成功，欢迎加入久久健康');
+    });
+  }
+
+  /* 滚动显现 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* 进度条动画 */
+  var bars = document.querySelectorAll('.bar i');
+  if('IntersectionObserver' in window){
+    var bio = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.style.width = en.target.getAttribute('data-w') || '0';
+          bio.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.4});
+    bars.forEach(function(b){ bio.observe(b); });
+  } else {
+    bars.forEach(function(b){ b.style.width = b.getAttribute('data-w') || '0'; });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "九九重阳久久健康",
+  "alternateName": "久久健康",
+  "url": "https://www.99chongyang-health.example/",
+  "description": "九九重阳久久健康，围绕重阳节登高、赏菊、敬老与秋日养生，为社区家庭提供健康生活方式内容与活动组织服务。",
+  "foundingDate": "2018",
+  "areaServed": "中国",
+  "knowsAbout": ["重阳节", "登高养生", "菊花茶饮", "老年健康", "秋冬季保健"],
+  "slogan": "九九重阳，久久健康",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "九九重阳久久健康",
+  "url": "https://www.99chongyang-health.example/",
+  "inLanguage": "zh-CN",
+  "description": "九九重阳久久健康官网，分享重阳节登高、敬老、菊花茶饮与秋冬养生指南。"
+}
+</script>
+
+</body>
+</html>
